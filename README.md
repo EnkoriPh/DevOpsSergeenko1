@@ -10,4 +10,4 @@
 | [ЛР 2.1](./labs/lab-00-ubuntu-virtualbox/README.md) | Выполнение задания 2.1 | `README.md` | 
 | [ЛР 2.2](./labs/lab-03-bash-stepik/README.md) | Выполнение задания 2.2 | `README.md` |
 | [ЛР 2.3](./labs/ex2.3.md) | Выполнение задания 2.3 | `README.md` | 
-| [ЛР 2.4](./labs/ex2.3.md) | Выполнение задания 2.4 | `README.md` | 
+| [ЛР 2.4](labs/ex2.4.md) | Выполнение задания 2.4 | `README.md` | 
