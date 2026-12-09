@@ -7,5 +7,5 @@
 
 | Работа | Тема | Формат отчёта | Материалы |
 | --- | --- | --- | --- |
-| [ЛР 2.1](./labs/lab-00-ubuntu-virtualbox/README.md) | Установка Ubuntu в VirtualBox | `README.md` | 3 скриншота |
-| [ЛР 2.2](./labs/lab-03-bash-stepik/README.md) | Прохождение курсв | `README.md` | 2 скриншота |
+| [ЛР 2.1](./labs/lab-00-ubuntu-virtualbox/README.md) | Выполнение задания 2.1 | `README.md` | 
+| [ЛР 2.2](./labs/lab-03-bash-stepik/README.md) | Выполнение задания 2.2 | `README.md` |
